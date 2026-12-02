@@ -1,0 +1,63 @@
+import { StyleSheet } from 'react-native';
+
+export default StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    padding: 20,
+    backgroundColor: '#0A0A12',
+  },
+  imagem: {
+    width: 100,
+    height: 100,
+    alignSelf: 'center',
+    marginBottom: 20,
+    resizeMode: 'contain',
+  },
+  titulo: {
+    fontSize: 24,
+    fontWeight: '900',
+    textAlign: 'center',
+    marginBottom: 20,
+    color: '#FCEE0A',
+    textTransform: 'uppercase',
+    letterSpacing: 2,
+    textShadowColor: '#FF003C',
+    textShadowOffset: { width: 2, height: 2 },
+    textShadowRadius: 1,
+  },
+  card: {
+    backgroundColor: '#12121F',
+    padding: 20,
+    borderRadius: 0,
+    borderWidth: 1.5,
+    borderColor: '#00F0FF',
+    borderLeftWidth: 4,
+    borderLeftColor: '#FF003C',
+    marginBottom: 25,
+  },
+  textoDescricao: {
+    fontSize: 16,
+    color: '#E0E0E0',
+    textAlign: 'center',
+    lineHeight: 22,
+    marginBottom: 15,
+  },
+  versao: {
+    fontSize: 13,
+    color: '#00F0FF',
+    textAlign: 'center',
+    fontWeight: 'bold',
+    textTransform: 'uppercase',
+    letterSpacing: 1.5,
+  },
+  voltar: {
+    textAlign: 'center',
+    color: '#FF003C',
+    fontSize: 14,
+    marginTop: 10,
+    fontWeight: 'bold',
+    textTransform: 'uppercase',
+    letterSpacing: 1,
+  },
+});
